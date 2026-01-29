@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/starwars/static/css/main.4a0578e9.css",
+    "main.js": "/starwars/static/js/main.881561d4.js",
+    "static/js/453.84af35f3.chunk.js": "/starwars/static/js/453.84af35f3.chunk.js",
+    "index.html": "/starwars/index.html",
+    "main.4a0578e9.css.map": "/starwars/static/css/main.4a0578e9.css.map",
+    "main.881561d4.js.map": "/starwars/static/js/main.881561d4.js.map",
+    "453.84af35f3.chunk.js.map": "/starwars/static/js/453.84af35f3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4a0578e9.css",
+    "static/js/main.881561d4.js"
+  ]
+}
